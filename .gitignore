@@ -22,3 +22,8 @@ next-env.d.ts
 
 coverage/
 *.tsbuildinfo
+
+# Internal screening materials — not for candidate-facing repo
+BUILD_SPEC-*.md
+ai_native_30_min_interview_packet_corrected_v2.pdf
+.claude/
