@@ -4,7 +4,7 @@ A small task manager app for an AI-assisted engineering screening exercise.
 
 ## Setup
 
-Requires Node 18+.
+Requires Node 20 (LTS) or newer.
 
 ```bash
 npm install
